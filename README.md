@@ -11,5 +11,5 @@ My LeetCode solutions.
 - [x] Stack & Queue
 - [x] Binary Tree
 - [x] Backtracking
-- [ ] Greedy
+- [x] Greedy
 - [ ] Dynamic Programming
